@@ -1,0 +1,145 @@
+body{
+    background-image: url(Image.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.description{
+  font-family: 'Lucida Handwriting', 'Bradley Hand', cursive;
+
+}
+
+img{
+    float: left;
+    width: 70%;
+    height: 75%;
+    position: absolute;
+}
+
+.pos_cen{
+    position: absolute;
+    width: 50%;
+    right: 5%;
+    top: 20%;
+    background-color: #d1c1a7;
+    padding: 15px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+header, footer{
+    position: fixed;
+    left: 0%;
+    width: 100%;
+    background: #55030c;
+    padding: 15px 20px;
+    flex-shrink: 0;
+}
+
+header {
+    top: 0%;
+    text-align: center;
+}
+
+footer{
+    bottom: 0;
+    text-align: center;
+}
+
+main{
+    padding-top: 70px;
+    padding-bottom: 70px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+a{
+    color: white;
+}
+
+.img_deg1{
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;           
+  gap: 20px;         
+  float: left;   
+  top: 20%;          
+  width: 30%;
+  height: 30%;
+}
+
+.container{
+    position: absolute;
+    width: 50%;
+    right: 5%;
+    top: 20%;
+    background-color: #dcd1b5;
+    padding: 15px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container1{
+    position: absolute;
+    width: 50%;
+    right: 5%;
+    top: 60%;
+    background-color: #dcd1b5;
+    padding: 15px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.img_deg2{
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;           
+  gap: 20px;         
+  float: left;   
+  top: 60%;          
+  width: 30%;
+  height: 30%;
+}
+
+.info{
+    background-color: #55573c;
+    margin-top: 5%;
+    font-family: 'Lucida Handwriting', 'Bradley Hand', cursive;
+
+}
+
+.phone{
+    font-size: medium;
+    font-family: 'Lucida Handwriting', 'Bradley Hand', cursive;
+}
+
+.class-tags li {
+  text-align: center;
+  color: black;
+  padding: 8px 14px;
+}
+
+.classes-section{
+    text-align: center;
+    background-color: #55573c;
+    font-family: 'Lucida Handwriting', 'Bradley Hand', cursive;
+}
+
+.main1{
+    padding-top: 70px;
+    padding-bottom: 70px;
+    padding-left: 70px;
+    padding-right: 70px;
+}
